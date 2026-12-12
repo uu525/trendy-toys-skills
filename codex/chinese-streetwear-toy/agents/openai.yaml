@@ -1,0 +1,4 @@
+interface:
+  display_name: "新中式潮玩萌物 · Trendy Toys"
+  short_description: "输入动物名即可绘制潮玩造型、精致配饰和有情绪的手作微缩场景"
+  default_prompt: "使用 $chinese-streetwear-toy 绘制一只在海边听贝壳的耳廓狐。"
